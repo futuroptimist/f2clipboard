@@ -6,12 +6,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v1
+      - uses: astral-sh/setup-uv@v7
       - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
       - run: uv pip install --system -e .
-      - run: uv pip install --system pytest flake8==7.4.1 black==26.5.1 clipboard coverage pytest-cov pyyaml
+      - run: uv pip install --system pytest flake8==7.4.1 black==26.10.1 clipboard coverage pytest-cov pyyaml
       - run: black --check f2clipboard.py tests
       - run: flake8
       - run: pytest --cov=f2clipboard --cov=tests -q
