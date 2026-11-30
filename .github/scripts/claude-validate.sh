@@ -40,7 +40,7 @@ pip_install() {
 case "$op" in
   prepare-deps)
     pip_install -e .
-    pip_install pytest flake8 black isort clipboard coverage pytest-cov pyyaml
+    pip_install pytest flake8 black==26.10.1 isort clipboard coverage pytest-cov pyyaml
     ;;
   lint)
     flake8 .
