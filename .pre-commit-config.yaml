@@ -12,7 +12,7 @@ repos:
         entry: bash scripts/checks.sh
         language: python
         additional_dependencies:
-          - ruff==0.17.4
+          - ruff==0.17.6
           - flake8==7.4.1
           - black==26.10.1
           - isort==9.0.2
